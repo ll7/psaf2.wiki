@@ -2,23 +2,19 @@ Auf Ubuntu 20.04:
 sudo apt-get update 
 sudp apt-get upgrade
 
-sudo apt-get update &&
-sudo apt-get install wget software-properties-common &&
-sudo add-apt-repository ppa:ubuntu-toolchain-r/test &&
-wget -O - https://apt.llvm.org/llvm-snapshot.gpg.key|sudo apt-key add - &&
-sudo apt-add-repository "deb http://apt.llvm.org/xenial/ llvm-toolchain-xenial-8 main" &&
-sudo apt-get update
+Lade von https://github.com/carla-simulator/carla/releases/tag/0.9.10 "CARLA_0.9.10.tar.gz
+Im Verzeichnis:
+/ImportAssets.sh
 
-sudo apg-get install python3-pip
-sudo apt install python2
-curl https://bootstrap.pypa.io/get-pip.py --output get-pip.py
-sudo python2 get-pip.py
+/CarlaUE4.sh
+Um Carla zu starten.
 
-sudo apt-get install build-essential clang-10 lld-9 g++-7 cmake ninja-build libvulkan1 python-dev python3-dev python3-pip libpng-dev libtiff5-dev libjpeg-dev tzdata sed curl unzip autoconf libtool rsync libxml2-dev &&
-pip2 install --user setuptools &&
-pip3 install --user -Iv setuptools==47.3.1 &&
-pip2 install --user distro &&
-pip3 install --user distro
+Installiere Python 3.7.9 (z.B. mit pyenv)
+in carla/PythonApi/carla/dist:
+easy_insteasy_install carla-0.9.10-py3.7-linux-x86_64.egg 
+pip install numpy
+pip install pygame
+in carla/PythonApi/Examples:
+python3 spawn_npc.py
 
-sudo update-alternatives --install /usr/bin/clang++ clang++ /usr/lib/llvm-10/bin/clang++ 180 &&
-sudo update-alternatives --install /usr/bin/clang clang /usr/lib/llvm-10/bin/clang 180
+Fertig!
