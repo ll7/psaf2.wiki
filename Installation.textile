@@ -44,4 +44,7 @@ rosdep update &&
 rosdep install --from-paths src --ignore-src -r &&
 
 catkin_make
+
+cd ..
+git pull https://github.com/ll7/psaf2.git
 </code></pre>
