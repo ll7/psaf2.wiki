@@ -1,7 +1,7 @@
 <pre><code>
 Auf Ubuntu 20.04:
 sudo apt-get update 
-sudp apt-get upgrade
+sudo apt-get upgrade
 
 # ros noetic
 # http://wiki.ros.org/noetic/Installation/Ubuntu
