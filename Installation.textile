@@ -47,4 +47,9 @@ catkin_make
 
 cd ..
 git pull https://github.com/ll7/psaf2.git
+
+cd ~/carla-ros-bridge/catkin-ws/src
+ln -s ../../psaf2
+cd ..
+catkin_make
 </code></pre>
