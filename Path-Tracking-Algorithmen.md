@@ -19,6 +19,6 @@ Falls das Modell eine lineare Darstellung in Form von Zustandsraummatrizen besit
 ### Nichtlineare Modelle
 Für nichtlineare Modelle kann das Optimierungsproblem mit numerischen Differentialgleichungslösungs-Verfahren gelöst werden. Dafür wird deutlich mehr Rechenleistung als für alle anderen Herangehensweisen benötigt. 
  ## Links
-als Quelle diente hauptsächlich [Automatic Steering Methods for Autonomous Automobile Path Tracking von Jarrod M. Snider](tps://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjy4IfBp7_tAhUPmBQKHU2LBbQQFjABegQIBhAC&url=https%3A%2F%2Fwww.ri.cmu.edu%2Fpub_files%2F2009%2F2%2FAutomatic_Steering_Methods_for_Autonomous_Automobile_Path_Tracking.pdf&usg=AOvVaw0PHOaLKDwWxGozTVRAqh-u)
+als Quelle diente hauptsächlich [Automatic Steering Methods for Autonomous Automobile Path Tracking von Jarrod M. Snider](https://www.ri.cmu.edu/pub_files/2009/2/Automatic_Steering_Methods_for_Autonomous_Automobile_Path_Tracking.pdf)
 
 gute Videoerklärungen gibts von der University of Toronto in Introduction to Selfdriving Cars ([hier](https://www.coursera.org/lecture/intro-self-driving-cars/lesson-3-geometric-lateral-control-stanley-bJoWh))
