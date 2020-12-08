@@ -11,5 +11,6 @@ Pure-Pursuit kann gut mit Unstetigkeiten im Pfad umgehen, kann aber insbesondere
 ### Stanley Methode
 Die Stanley Methode verwendet als Referenzpunkt die Vorderachse des Ego-Cars. Zu diesem Punkt wird der nächstgelegene Punkt auf dem Pfad ermittelt, und dessen Richtung (theta_e) bestimmt. Um laterale Fehler auszugleichen wird nun noch ein Term hinzugefügt, der das Ego Car direkt auf den Pfad zusteuert, und zwar umso stärker, desto weiter es vom Pfad entfernt ist. Es ergibt sich folgende Formel, wobei e_fa der Abstand zum Pfad und v_x die Geschwindigkeit des Ego Cars ist. k ist ein einstellbarer Gain-Parameter.
 ![](https://github.com/ll7/psaf2/blob/main/documentation/wiki/path-tracking/formula-stanley.png)
-Die Stanley Methode konvergiert unabhängig von den Anfangsbedigungen stets auf den Pfad und ist einfach zu verstehen und zu berechnen. Sie ist gut für niedrige und hohe Geschwindigkeiten geeignet, hat aber Probleme mit Unstetigkeiten im Pfad.
+Die Stanley Methode konvergiert unabhängig von den Anfangsbedigungen stets auf den Pfad und ist einfach zu verstehen und zu berechnen. Sie ist gut für niedrige und hohe Geschwindigkeiten geeignet, hat aber Probleme mit Unstetigkeiten im Pfad. Sie ist erprobt und wurde nach dem Fahrzeug Stanley, das die Darpa Grand Challenge gewann, benannt. In diesem kam sie auch zum Einsatz.
+## Model Predictive Algorithmen
  
