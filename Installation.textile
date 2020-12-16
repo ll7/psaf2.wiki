@@ -43,6 +43,10 @@ rosdep install --from-paths src --ignore-src -r &&
 
 catkin_make
 
+echo "source ~/carla-ros-bridge/catkin_ws/devel/setup.bash" >> ~/.bashrc && 
+source ~./bashrc
+
+
 cd ..
 git clone https://github.com/ll7/psaf2.git
 
