@@ -50,4 +50,15 @@ cd ~/carla-ros-bridge/catkin_ws/src
 ln -s ../../psaf2
 cd ..
 catkin_make
+
+# Lanelet
+sudo apt-get install ros-noetic-rospack ros-noetic-catkin ros-noetic-mrt-cmake-modules
+sudo apt-get install libboost-dev libeigen3-dev libgeographic-dev libpugixml-dev libboost-python-dev
+cd ~/carla-ros-bridge
+git clone https://github.com/fzi-forschungszentrum-informatik/lanelet2.git
+cd ~/carla-ros-bridge/catkin_ws/src
+ln -s ../../lanelet2
+cd ..
+catkin_make
+
 </code></pre>
