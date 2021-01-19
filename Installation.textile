@@ -31,7 +31,6 @@ cd ~/carla-ros-bridge &&
 git clone https://github.com/carla-simulator/ros-bridge.git &&
 cd ros-bridge &&
 git submodule update --init &&
-git checkout 0.9.10.1
 git checkout 0.9.10.1 &&
 cd ../catkin_ws/src &&
 ln -s ../../ros-bridge &&
