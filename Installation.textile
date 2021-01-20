@@ -60,7 +60,7 @@ catkin_make
 #pip3 install opendrive2lanelet && 
 #pip3 uninstall commonroad-io &&
 #pip3 install commonroad-io==2020.2
-pip3 install commonroad-io %%
+pip3 install commonroad-io &&
 pip3 install opendrive2lanelet 
 
 </code></pre>
