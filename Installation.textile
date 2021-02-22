@@ -63,4 +63,8 @@ catkin_make
 pip3 install commonroad-io &&
 pip3 install opendrive2lanelet 
 
+# Behavior Trees
+pip3 install py_trees &&
+sudo apt install ros-noetic-py-trees-ros
+
 </code></pre>
