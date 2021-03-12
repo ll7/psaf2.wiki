@@ -67,4 +67,8 @@ pip3 install opendrive2lanelet
 pip3 install py_trees &&
 sudo apt install ros-noetic-py-trees-ros
 
+# Tesseract
+sudo apt install tesseract-ocr &&
+pip3 install pytesseract
+
 </code></pre>
