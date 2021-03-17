@@ -71,4 +71,7 @@ sudo apt install ros-noetic-py-trees-ros
 sudo apt install tesseract-ocr &&
 pip3 install pytesseract
 
+#sklearn
+pip3 install sklearn
+
 </code></pre>
