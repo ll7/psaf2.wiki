@@ -51,6 +51,9 @@ source ~/.bashrc
 cd ~/carla-ros-bridge &&
 git clone https://github.com/ll7/psaf2.git &&
 cd psaf2 && 
+# install with script:
+./install_dependencies.sh
+#or:
 git submodule update --init &&
 cd ~/carla-ros-bridge/catkin_ws/src &&
 ln -s ../../psaf2 &&
