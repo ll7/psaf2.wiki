@@ -14,7 +14,7 @@ source ~/.bashrc
 cd ~/Downloads &&
 wget https://carla-releases.s3.eu-west-3.amazonaws.com/Linux/CARLA_0.9.10.1.tar.gz &&
 mkdir -p ~/carla0.9.10.1 &&
-tar -xf CARLA_0.9.10.1.tar.gz -C ~/carla0.9.10.1 # extract &&
+tar -xf CARLA_0.9.10.1.tar.gz -C ~/carla0.9.10.1 &&  # extract
 echo "export PYTHONPATH=$PYTHONPATH:~/carla0.9.10.1/PythonAPI/carla/dist/carla-0.9.10-py3.7-linux-x86_64.egg" >> ~/.bashrc &&
 sudo apt install python3-pip &&
 pip3 install --user pygame numpy
@@ -57,11 +57,9 @@ cd .. &&
 catkin_make
 
 # Lanelet
-#pip3 install opendrive2lanelet && 
-#pip3 uninstall commonroad-io &&
-#pip3 install commonroad-io==2020.2
-pip3 install commonroad-io &&
-pip3 install opendrive2lanelet 
+pip3 install opendrive2lanelet && 
+sudo pip3 uninstall commonroad-io &&
+pip3 install commonroad-io==2020.2
 
 # Behavior Trees
 pip3 install py_trees &&
