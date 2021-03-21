@@ -1,6 +1,7 @@
 <pre><code>
 Auf Ubuntu 20.04:
 sudo apt-get update 
+# ______ install Carla + ROS + Carla Ros Bridge __________
 # ros noetic
 # http://wiki.ros.org/noetic/Installation/Ubuntu
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list' &&
@@ -46,8 +47,8 @@ catkin_make
 echo "source ~/carla-ros-bridge/catkin_ws/devel/setup.bash" >> ~/.bashrc && 
 source ~/.bashrc
 
-
-cd .. &&
+# _________ install psaf2 __________
+cd ~/carla-ros-bridge &&
 git clone https://github.com/ll7/psaf2.git &&
 cd psaf2 && 
 git submodule update --init &&
